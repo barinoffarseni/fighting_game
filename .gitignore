@@ -1,1 +1,5 @@
 .DS_store
+node_modules
+docker
+.env
+.github/PULL_REQUEST_TEMPLATE/pull_request_template.md

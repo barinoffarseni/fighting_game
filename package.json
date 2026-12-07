@@ -2,6 +2,9 @@
   "name": "fighting-game-example",
   "version": "2.0.0",
   "description": "socket.io based fighting game app",
+  "scripts": {
+    "postinstall": "node -e \"require('node:fs').copyFileSync('node_modules/socket.io-client/dist/socket.io.js', 'client/socket.io.js')\""
+  },
   "standard": {
     "ignore": [
       "/client/socket.io.js"
